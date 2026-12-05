@@ -27,3 +27,12 @@ def test_bangla_slice_does_not_get_worse(retriever):
     MIN = 0.90
     bangla = [q for q in load_queries("visible.jsonl") if q["slice"] == "bangla"]
     assert evaluate(retriever, bangla, k=10).recall >= MIN
+
+
+# 4. My own test: a partly replaced notice must stay findable for the courses the
+#    replacement does not change (found in D4: notice 117 replaces 088 but only
+#    changes CSE 4115, so CSE 4101 still needs 088).
+@pytest.mark.xfail(reason="known D4 limitation with drop_superseded=true (q031); see decisions.md")
+def test_partly_superseded_notice_still_answers_other_courses(retriever):
+    top3 = [h["doc_id"] for h in retriever.search("CSE 4101 midterm date", user_role="student", k=3)]
+    assert "IIT-2026-088" in top3

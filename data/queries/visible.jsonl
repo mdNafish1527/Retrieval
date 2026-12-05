@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "which lab is the cloud cost optimisation workshop on 8 May 2025 in", "user_role": "student", "relevant": ["IIT-2026-040"], "slice": "english"}
+{"qid": "s002", "query": "how many seats in the competitive programming workshop", "user_role": "student", "relevant": ["IIT-2026-058"], "slice": "english"}
+{"qid": "s003", "query": "hands-on workshop on 7 July 2026", "user_role": "student", "relevant": ["IIT-2026-068"], "slice": "date"}
+{"qid": "s004", "query": "CSE 4103 class cancelled 8 April", "user_role": "student", "relevant": ["IIT-2026-029"], "slice": "course_code"}
+{"qid": "s005", "query": "invigilation duty roster 3rd semester", "user_role": "student", "relevant": [], "slice": "permission"}
+{"qid": "s006", "query": "CSE 4116 er class bondho kobe", "user_role": "student", "relevant": ["IIT-2026-034"], "slice": "banglish"}
+{"qid": "s007", "query": "MSSE 601 er 7 July 2025 er class ki bondho", "user_role": "student", "relevant": ["IIT-2026-070"], "slice": "banglish"}
+{"qid": "s008", "query": "৩ জুলাই ২০২৬ এর ডেটা প্রাইভেসি সেমিনার কোথায়", "user_role": "student", "relevant": ["IIT-2026-095"], "slice": "bangla→english"}
+{"qid": "s009", "query": "CSE 4115 এর ক্লাস কবে বাতিল", "user_role": "student", "relevant": ["IIT-2026-009"], "slice": "bangla"}
+{"qid": "s010", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
