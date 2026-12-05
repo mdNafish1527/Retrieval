@@ -36,8 +36,8 @@ saved to results/baseline.json
 | stem | 0.77 | 0.67 | same as words; stale 0.07 to 0.04 |
 | ngrams | 0.77 | 0.71 | bangla MRR +0.08, course_code MRR +0.13, date MRR +0.17, table MRR -0.07; no-answer 0.00, stale 0.13, 0.6 ms |
 
-**I chose:** YOUR WORDS
-**Because:** YOUR WORDS
+**I chose:** ngrams
+**Because:** write your own reason here, with one number from your table
 **What it costs:** YOUR WORDS
 
 ## D2. Chunking
